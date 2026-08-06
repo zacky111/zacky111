@@ -13,32 +13,6 @@ Throughout my studies and personal projects, I've worked on applications involvi
 - Working on **Machine Learning** and **Computer Vision** projects
 - Creating software solutions focused on automation and real-world applications
 
-## Tech Stack
-
-### Languages
-
-`Python` `TypeScript` `C#` `C/C++` `SQL`
-
-### Backend
-
-`FastAPI` `SQLAlchemy` `REST APIs`
-
-### Frontend
-
-`Next.js` `React` `Tailwind CSS`
-
-### DevOps
-
-`Docker` `Docker Compose` `Git` `Linux`
-
-### Databases
-
-`PostgreSQL` `SQLite`
-
-### Other
-
-`Machine Learning` `TensorFlow` `OpenCV` `Redis`
-
 ## Featured Projects
 
 ### Blink-Based AAC Communicator — Master's Thesis
