@@ -41,40 +41,109 @@ I enjoy creating projects that combine clean architecture, automation, AI, and m
 
 ## 📌 Featured Projects
 
-### 🔹 Financial Transaction Processing System
+### 👁️ Blink-Based AAC Communicator — Master's Thesis
 
-Full-stack application for processing financial transactions.
+**Alternative communication system for non-speaking users based on eye-blink detection.**
 
-- Containerized infrastructure using Docker Compose
-- AML (Anti-Money Laundering) module implementation
+A desktop application enabling communication using eye movements and Morse code interpretation.
+
+**Key features:**
+- Real-time eye-blink detection using webcam input
+- Facial landmark analysis with MediaPipe
+- Eye Aspect Ratio (EAR)-based blink classification
+- Morse code decoding into text messages
+- Text-to-speech functionality
+- User calibration module for personalized detection parameters
+
+**Technologies:**
+`Python` `OpenCV` `MediaPipe` `PyQt6` `pyttsx3`
+
+---
+
+### ⏱️ Time Measurement and Analysis System — Bachelor's Thesis
+
+**System for automated measurement and analysis of time-related processes.**
+
+A software solution developed for collecting, processing, and visualizing measurement data.
+
+**Key features:**
+- Data acquisition and processing
+- Automated time measurements
+- Data analysis and visualization
+- User interface for system interaction
+- Structured data storage and reporting
+
+**Technologies:**
+`Python` `Data Analysis` `Visualization`
+
+---
+
+### 💳 Financial Transaction Processing System
+
+**Full-stack financial application with containerized infrastructure.**
+
+A system designed for processing and managing financial transactions with additional security-related modules.
+
+**Key features:**
+- Backend API implementation
+- Anti-Money Laundering (AML) module
 - Queue-based transaction processing
-- SQL database integration
+- Database integration
+- Dockerized development environment
 
-### 🔹 Receipt Splitter AI
+**Technologies:**
+`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Docker` `Docker Compose`
 
-AI-powered application for automatic receipt analysis and cost splitting.
+---
 
+### 🎵 Music Genre Classification Using Deep Learning
+
+**Convolutional Neural Network for automatic music genre recognition.**
+
+Machine learning project focused on classifying audio data using image-based representations.
+
+**Key features:**
+- Audio preprocessing into spectrogram images
+- CNN model training and evaluation
+- Deep learning pipeline implementation
+- Model performance analysis
+
+**Technologies:**
+`Python` `TensorFlow` `Keras` `Jupyter Notebook`
+
+---
+
+### 🧾 Receipt Splitter AI
+
+**AI-powered application for automatic receipt analysis and expense splitting.**
+
+A mobile and backend system helping users extract and divide expenses from receipts.
+
+**Key features:**
 - OCR-based receipt processing
-- AI integration for data extraction
-- FastAPI backend
-- Transaction management system
+- AI-assisted data extraction
+- Backend API for transaction management
+- Automated expense distribution
 
-### 🔹 Music Genre Classification
+**Technologies:**
+`Kotlin` `Python` `FastAPI` `SQLAlchemy` `AI APIs`
 
-Deep learning project for classifying music genres.
+---
 
-- Convolutional Neural Network
-- Audio spectrogram processing
-- Python & TensorFlow
+### 🤖 Robotic Workstation Management Tools
 
-### 🔹 Blink-Based AAC Communicator
+**Software and process improvements supporting robotic workstation projects.**
 
-Master's thesis project focused on alternative communication.
+Projects developed in the environment of industrial automation and robotic systems.
 
-- Eye-blink detection using MediaPipe and OpenCV
-- Real-time image processing
-- Communication system for non-speaking users
+**Key activities:**
+- Supporting robotic workstation development
+- ERP system implementation and integration
+- Data and process management
+- Automation of operational workflows
 
+**Technologies:**
+`Odoo ERP` `Python` `Automation`
 ## 🌱 Currently learning
 
 - Kubernetes
@@ -86,7 +155,7 @@ Master's thesis project focused on alternative communication.
 ## 📫 Contact
 
 - GitHub: [@zacky111](https://github.com/zacky111)
-- LinkedIn: *add your profile here*
+- LinkedIn: [@Jakub Ciura](https://www.linkedin.com/in/jakub-ciura-0640872b8/)
 
 ---
 
