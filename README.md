@@ -1,19 +1,19 @@
 
-# Hi there 👋 I'm Jakub
+# Hi there, I'm Jakub 👋
 
-I'm a Computer Science & Automation graduate student with a passion for backend development, DevOps, and building practical software.
+I'm a Master's student in **Automation and Robotics** at AGH University of Science and Technology, specializing in **Computer Science in Control and Management**. I'm passionate about software development, backend engineering, and building practical solutions that combine programming, automation, and modern technologies.
 
-I enjoy creating projects that combine clean architecture, automation, AI, and modern software engineering practices. Currently, I'm expanding my skills in Python, Docker, FastAPI, and cloud technologies.
+Throughout my studies and personal projects, I've worked on applications involving backend systems, machine learning, computer vision, data processing, and containerized environments. Currently, I'm expanding my skills in **Python, FastAPI, Docker, and DevOps practices**.
 
-## 🚀 What I'm working on
+## What I'm working on
 
-- Backend development with **Python** and **FastAPI**
-- Containerized applications using **Docker**
-- Learning **DevOps** and CI/CD workflows
-- Machine Learning and Computer Vision projects
-- Building software that solves real-world problems
+- Developing backend applications with **Python** and **FastAPI**
+- Building and containerizing applications using **Docker**
+- Exploring **DevOps**, CI/CD, and software architecture
+- Working on **Machine Learning** and **Computer Vision** projects
+- Creating software solutions focused on automation and real-world applications
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -39,9 +39,9 @@ I enjoy creating projects that combine clean architecture, automation, AI, and m
 
 `Machine Learning` `TensorFlow` `OpenCV` `Redis`
 
-## 📌 Featured Projects
+## Featured Projects
 
-### 👁️ Blink-Based AAC Communicator — Master's Thesis
+### Blink-Based AAC Communicator — Master's Thesis
 
 **Alternative communication system for non-speaking users based on eye-blink detection.**
 
@@ -60,7 +60,7 @@ A desktop application enabling communication using eye movements and Morse code 
 
 ---
 
-### ⏱️ Time Measurement and Analysis System — Bachelor's Thesis
+### Time Measurement and Analysis System — Bachelor's Thesis
 
 **System for automated measurement and analysis of time-related processes.**
 
@@ -78,7 +78,7 @@ A software solution developed for collecting, processing, and visualizing measur
 
 ---
 
-### 💳 Financial Transaction Processing System
+### Financial Transaction Processing System
 
 **Full-stack financial application with containerized infrastructure.**
 
@@ -96,7 +96,7 @@ A system designed for processing and managing financial transactions with additi
 
 ---
 
-### 🎵 Music Genre Classification Using Deep Learning
+### Music Genre Classification Using Deep Learning
 
 **Convolutional Neural Network for automatic music genre recognition.**
 
@@ -113,7 +113,7 @@ Machine learning project focused on classifying audio data using image-based rep
 
 ---
 
-### 🧾 Receipt Splitter AI
+### Receipt Splitter AI
 
 **AI-powered application for automatic receipt analysis and expense splitting.**
 
@@ -130,7 +130,7 @@ A mobile and backend system helping users extract and divide expenses from recei
 
 ---
 
-### 🤖 Robotic Workstation Management Tools
+### Robotic Workstation Management Tools
 
 **Software and process improvements supporting robotic workstation projects.**
 
@@ -144,7 +144,7 @@ Projects developed in the environment of industrial automation and robotic syste
 
 **Technologies:**
 `Odoo ERP` `Python` `Automation`
-## 🌱 Currently learning
+## Currently learning
 
 - Kubernetes
 - CI/CD pipelines
@@ -152,11 +152,8 @@ Projects developed in the environment of industrial automation and robotic syste
 - System design
 - Software architecture
 
-## 📫 Contact
+## Contact
 
 - GitHub: [@zacky111](https://github.com/zacky111)
 - LinkedIn: [@Jakub Ciura](https://www.linkedin.com/in/jakub-ciura-0640872b8/)
 
----
-
-⭐ Always building, always learning.
