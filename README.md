@@ -42,13 +42,35 @@ A software solution developed for collecting, processing, and visualizing measur
 
 **Key features:**
 - Data acquisition and processing
-- Automated time measurements
+- Automated time measurements, with analysis and compensation of time drift
 - Data analysis and visualization
 - User interface for system interaction
 - Structured data storage and reporting
 
 **Technologies:**
-`Python` `Data Analysis` `Visualization`
+`Python` `RaspberryPi` `CAD design` `Data Analysis` `Visualization`
+
+---
+
+### VALD Hub Integration & Sports Performance Dashboard
+
+**Interactive dashboard for analysing athlete performance data from VALD Hub and ForceDecks systems.**
+
+A Python-based application that retrieves force plate measurements through the VALD Hub API and provides tools for analysing and comparing athlete performance across training sessions.
+
+**Key features:**
+
+- Integration with the **VALD Hub API**
+- Retrieval and processing of athlete and training data
+- Analysis of 100+ performance metrics
+- Comparison of individual training sessions and trials
+- Left vs. right limb and asymmetry analysis
+- Interactive data visualizations and performance trends
+- Metric categorization and data normalization
+- Caching for improved application performance
+
+**Technologies:**
+`Python` `Streamlit` `REST API` `Pandas` `Data Visualization`
 
 ---
 
@@ -66,7 +88,7 @@ A system designed for processing and managing financial transactions with additi
 - Dockerized development environment
 
 **Technologies:**
-`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Docker` `Docker Compose`
+`Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Docker` 
 
 ---
 
